@@ -1,0 +1,245 @@
+{
+  "run_id": "2026-06-16",
+  "fetched_at": "2026-06-16T07:04:04.540332+00:00",
+  "data_dir": "/Users/griffith/Projects/AI/CollegeFit AI/.claude/worktrees/thirsty-poitras-03270c/data",
+  "raw_dir": "raw/official",
+  "summary": {
+    "sources_total": 7,
+    "attachments_total": 7,
+    "attachments_ok": 7,
+    "attachments_failed": 0
+  },
+  "sources": [
+    {
+      "source_id": "moe_colleges_2025_ordinary",
+      "dataset": "national_colleges",
+      "category": "college_catalog",
+      "authority_tier": "A1",
+      "publisher": "教育部 / 阳光高考",
+      "province": null,
+      "year": 2025,
+      "announcement_url": "https://gaokao.chsi.com.cn/gkxx/zc/moe/202506/20250627/2293393219.html",
+      "notes": "全国普通高等学校名单；用于 colleges 静态底座。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://t2.chei.com.cn/news/getfile/2293393220-2293393219-6983a2172b57519d65a5fe22f93727a5.xls",
+          "final_url": "https://t2.chei.com.cn/news/getfile/2293393220-2293393219-6983a2172b57519d65a5fe22f93727a5.xls",
+          "path": "raw/official/national/2025/national_colleges/moe_colleges_2025_ordinary.全国普通高等学校名单.xls",
+          "bytes": 445440,
+          "content_type": null,
+          "sha256": "242939400ecf49de38d6b6a82184413e26bf2e88122ded89dc216357e6c62949",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/national/2025/national_colleges/moe_colleges_2025_ordinary.全国普通高等学校名单.xls",
+          "raw_sha256": "242939400ecf49de38d6b6a82184413e26bf2e88122ded89dc216357e6c62949",
+          "label": "全国普通高等学校名单.xls",
+          "expected_kind": "xls",
+          "source_url": "https://t2.chei.com.cn/news/getfile/2293393220-2293393219-6983a2172b57519d65a5fe22f93727a5.xls"
+        }
+      ]
+    },
+    {
+      "source_id": "sd_2023_score_segments",
+      "dataset": "score_segments",
+      "category": "score_rank",
+      "authority_tier": "A0",
+      "publisher": "山东省教育招生考试院",
+      "province": "山东",
+      "year": 2023,
+      "announcement_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6212",
+      "notes": "2023年夏季高考文化成绩一分一段表；山东综合改革省份。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://www.sdzk.cn/Floadup/file/20230625/6382330466178390033845468.xls",
+          "final_url": "https://www.sdzk.cn/Floadup/file/20230625/6382330466178390033845468.xls",
+          "path": "raw/official/山东/2023/score_segments/sd_2023_score_segments.2023年夏季高考文化成绩一分一段表.xls",
+          "bytes": 87040,
+          "content_type": null,
+          "sha256": "74121c4034e5c550f6dd49b1b89197a81e453d42af348beb6616a9e839581f69",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/山东/2023/score_segments/sd_2023_score_segments.2023年夏季高考文化成绩一分一段表.xls",
+          "raw_sha256": "74121c4034e5c550f6dd49b1b89197a81e453d42af348beb6616a9e839581f69",
+          "label": "2023年夏季高考文化成绩一分一段表.xls",
+          "expected_kind": "xls",
+          "source_url": "https://www.sdzk.cn/Floadup/file/20230625/6382330466178390033845468.xls"
+        }
+      ]
+    },
+    {
+      "source_id": "sd_2024_score_segments",
+      "dataset": "score_segments",
+      "category": "score_rank",
+      "authority_tier": "A0",
+      "publisher": "山东省教育招生考试院",
+      "province": "山东",
+      "year": 2024,
+      "announcement_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6577",
+      "notes": "2024年夏季高考文化成绩一分一段表；山东综合改革省份。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://www.sdzk.cn/Floadup/file/20240625/6385492724297110442689837.xls",
+          "final_url": "https://www.sdzk.cn/Floadup/file/20240625/6385492724297110442689837.xls",
+          "path": "raw/official/山东/2024/score_segments/sd_2024_score_segments.2024年夏季高考文化成绩一分一段表.xls",
+          "bytes": 86528,
+          "content_type": null,
+          "sha256": "51e84bd57fc9da620f079d8f2fab54a0cfbb188e5d4723c397690cbcf9265523",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/山东/2024/score_segments/sd_2024_score_segments.2024年夏季高考文化成绩一分一段表.xls",
+          "raw_sha256": "51e84bd57fc9da620f079d8f2fab54a0cfbb188e5d4723c397690cbcf9265523",
+          "label": "2024年夏季高考文化成绩一分一段表.xls",
+          "expected_kind": "xls",
+          "source_url": "https://www.sdzk.cn/Floadup/file/20240625/6385492724297110442689837.xls"
+        }
+      ]
+    },
+    {
+      "source_id": "sd_2025_score_segments",
+      "dataset": "score_segments",
+      "category": "score_rank",
+      "authority_tier": "A0",
+      "publisher": "山东省教育招生考试院",
+      "province": "山东",
+      "year": 2025,
+      "announcement_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6943",
+      "notes": "2025年夏季高考文化成绩一分一段表；山东综合改革省份。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://www.sdzk.cn/Floadup/file/20250625/6388646133710894671069456.xls",
+          "final_url": "https://www.sdzk.cn/Floadup/file/20250625/6388646133710894671069456.xls",
+          "path": "raw/official/山东/2025/score_segments/sd_2025_score_segments.2025年夏季高考文化成绩一分一段表.xls",
+          "bytes": 86016,
+          "content_type": null,
+          "sha256": "b04759698c8f6022628f2ee514c9181313f472fcb962b2d65dd62cc038fbbe0b",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/山东/2025/score_segments/sd_2025_score_segments.2025年夏季高考文化成绩一分一段表.xls",
+          "raw_sha256": "b04759698c8f6022628f2ee514c9181313f472fcb962b2d65dd62cc038fbbe0b",
+          "label": "2025年夏季高考文化成绩一分一段表.xls",
+          "expected_kind": "xls",
+          "source_url": "https://www.sdzk.cn/Floadup/file/20250625/6388646133710894671069456.xls"
+        }
+      ]
+    },
+    {
+      "source_id": "sd_2023_regular_batch_1_admission",
+      "dataset": "admission_records",
+      "category": "投档情况",
+      "authority_tier": "A0",
+      "publisher": "山东省教育招生考试院",
+      "province": "山东",
+      "year": 2023,
+      "announcement_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6279",
+      "notes": "山东省2023年普通类常规批第1次志愿投档情况表。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://www.sdzk.cn/Floadup/file/20230719/6382538122655052185031609.xls",
+          "final_url": "https://www.sdzk.cn/Floadup/file/20230719/6382538122655052185031609.xls",
+          "path": "raw/official/山东/2023/admission_records/sd_2023_regular_batch_1_admission.山东省2023年普通类常规批第1次志愿投档情况表.xls",
+          "bytes": 2158592,
+          "content_type": null,
+          "sha256": "4a82c4fc343057666554d75fbf9f93449f41d46924abe44588ea49e0c77ecd0c",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/山东/2023/admission_records/sd_2023_regular_batch_1_admission.山东省2023年普通类常规批第1次志愿投档情况表.xls",
+          "raw_sha256": "4a82c4fc343057666554d75fbf9f93449f41d46924abe44588ea49e0c77ecd0c",
+          "label": "山东省2023年普通类常规批第1次志愿投档情况表.xls",
+          "expected_kind": "xls",
+          "source_url": "https://www.sdzk.cn/Floadup/file/20230719/6382538122655052185031609.xls"
+        }
+      ]
+    },
+    {
+      "source_id": "sd_2024_regular_batch_1_admission",
+      "dataset": "admission_records",
+      "category": "投档情况",
+      "authority_tier": "A0",
+      "publisher": "山东省教育招生考试院",
+      "province": "山东",
+      "year": 2024,
+      "announcement_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6656",
+      "notes": "山东省2024年普通类常规批第1次志愿投档情况表。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://www.sdzk.cn/Floadup/file/20240719/6385700532268895241675882.xls",
+          "final_url": "https://www.sdzk.cn/Floadup/file/20240719/6385700532268895241675882.xls",
+          "path": "raw/official/山东/2024/admission_records/sd_2024_regular_batch_1_admission.山东省2024年普通类常规批第1次志愿投档情况表.xls",
+          "bytes": 3644416,
+          "content_type": null,
+          "sha256": "16410853de10dd23b6e9d2e9f2aa9db923e23a35c2a5a8bf089f5b96a44376a9",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/山东/2024/admission_records/sd_2024_regular_batch_1_admission.山东省2024年普通类常规批第1次志愿投档情况表.xls",
+          "raw_sha256": "16410853de10dd23b6e9d2e9f2aa9db923e23a35c2a5a8bf089f5b96a44376a9",
+          "label": "山东省2024年普通类常规批第1次志愿投档情况表.xls",
+          "expected_kind": "xls",
+          "source_url": "https://www.sdzk.cn/Floadup/file/20240719/6385700532268895241675882.xls"
+        }
+      ]
+    },
+    {
+      "source_id": "sd_2025_regular_batch_1_admission",
+      "dataset": "admission_records",
+      "category": "投档情况",
+      "authority_tier": "A0",
+      "publisher": "山东省教育招生考试院",
+      "province": "山东",
+      "year": 2025,
+      "announcement_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6996",
+      "notes": "山东省2025年普通类常规批第1次志愿投档情况表。",
+      "attachments": [
+        {
+          "ok": true,
+          "status": "cached",
+          "url": "https://www.sdzk.cn/Floadup/file/20250719/6388855130412530367357143.xls",
+          "final_url": "https://www.sdzk.cn/Floadup/file/20250719/6388855130412530367357143.xls",
+          "path": "raw/official/山东/2025/admission_records/sd_2025_regular_batch_1_admission.山东省2025年普通类常规批第1次志愿投档情况表.xls",
+          "bytes": 1964544,
+          "content_type": null,
+          "sha256": "9fdc37c96d3ddceec0f62da7021f8ae01f3cbc6eac7d3698c2efcd202f0c87f1",
+          "sniff": {
+            "kind": "ole2",
+            "detail": "legacy Office binary, likely .xls/.doc"
+          },
+          "elapsed_ms": 0,
+          "raw_file": "raw/official/山东/2025/admission_records/sd_2025_regular_batch_1_admission.山东省2025年普通类常规批第1次志愿投档情况表.xls",
+          "raw_sha256": "9fdc37c96d3ddceec0f62da7021f8ae01f3cbc6eac7d3698c2efcd202f0c87f1",
+          "label": "山东省2025年普通类常规批第1次志愿投档情况表.xls",
+          "expected_kind": "xls",
+          "source_url": "https://www.sdzk.cn/Floadup/file/20250719/6388855130412530367357143.xls"
+        }
+      ]
+    }
+  ]
+}
